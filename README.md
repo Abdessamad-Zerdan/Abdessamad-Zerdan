@@ -10,6 +10,21 @@ Computer Engineering @ Sakarya University of Applied Sciences (graduating 2027) 
 [![Email](https://img.shields.io/badge/Email-zerdanabdessamad%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:zerdanabdessamad@gmail.com)
 ![Open to](https://img.shields.io/badge/open%20to-internships%20%26%20junior%20AI%20roles-2E8B57)
 
+<details>
+<summary>🇹🇷 <b>Türkçe özet</b></summary>
+
+<br>
+
+Uygulamalı yapay zekâ mühendisiyim: LLM ve RAG sistemleri, olasılıksal tahminleme ve lojistik/iş süreçleri için optimizasyon üzerine çalışıyorum. Sakarya Uygulamalı Bilimler Üniversitesi, Bilgisayar Mühendisliği (2027 mezuniyet).
+
+- **Agenthon 2026** (NeurIPS 2026), Tahminleme kategorisi: Finalde 87 takım arasında **19.**, tek kişilik takım olarak.
+- **TEKNOFEST 2026**, Yapay Zekâ Destekli Lojistik Ana Hat Optimizasyonu: ARTAI takımıyla **yarı finalist**, taşıma maliyetinde %45'e varan düşüş.
+- **Command Center**: Gmail, Takvim ve Görevler'i yapay zekâ ile önceliklendirilmiş tek bir günlük özete dönüştüren, kendi sunucusunda çalışan asistan.
+
+Yapay zekâ / LLM alanında **staj ve junior pozisyonlara** açığım. İletişim: [LinkedIn](https://www.linkedin.com/in/abdessamad-zerdan) veya zerdanabdessamad@gmail.com.
+
+</details>
+
 ---
 
 ### 🏆 Competitions
