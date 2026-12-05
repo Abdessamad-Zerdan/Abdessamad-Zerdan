@@ -6,8 +6,8 @@
 I build AI systems that turn messy, real-world inputs into decisions: LLM and RAG applications, probabilistic forecasting, and optimization for logistics and business operations. I care about the whole system: clean backend design, reliable data flow, and tests that hold up as a project grows.<br>
 <sub>Gerçek dünyadaki dağınık verileri karara dönüştüren yapay zekâ sistemleri geliştiriyorum: LLM ve RAG uygulamaları, olasılıksal tahminleme ve lojistik ile iş süreçleri için optimizasyon.</sub>
 
-Computer Engineering @ Sakarya University of Applied Sciences (graduating 2027) · 📍 Sakarya, Türkiye · English · Arabic · Turkish · French<br>
-<sub>Sakarya Uygulamalı Bilimler Üniversitesi, Bilgisayar Mühendisliği (2027 mezuniyet) · İngilizce · Arapça · Türkçe · Fransızca</sub>
+Computer Engineering @ Sakarya University of Applied Sciences (graduating 2028) · 📍 Sakarya, Türkiye · English · Arabic · Turkish · French<br>
+<sub>Sakarya Uygulamalı Bilimler Üniversitesi, Bilgisayar Mühendisliği (2028 mezuniyet) · İngilizce · Arapça · Türkçe · Fransızca</sub>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abdessamad--zerdan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdessamad-zerdan)
 [![Email](https://img.shields.io/badge/Email-zerdanabdessamad%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:zerdanabdessamad@gmail.com)
